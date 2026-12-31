@@ -7,5 +7,6 @@ def grnc(n: int) -> str:
   elif n == 6: return 'VI'
   elif n == 7: return 'VII'
   elif n == 8: return 'VIII'
+  elif n == 9: return 'IX'
 
 print(grnc(1))
