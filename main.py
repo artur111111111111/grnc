@@ -11,5 +11,6 @@ def grnc(n: int) -> str:
   elif n == 10: return 'X'
   elif n == 11: return 'XI'
   elif n == 12: return 'XII'
+  elif n == 13: return 'XIII'
 
 print(grnc(1))
