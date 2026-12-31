@@ -4,5 +4,6 @@ def grnc(n: int) -> str:
   elif n == 3: return 'III'
   elif n == 4: return 'IV'
   elif n == 5: return 'V'
+  elif n == 6: return 'VI'
 
 print(grnc(1))
